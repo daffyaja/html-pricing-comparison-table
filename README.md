@@ -8,5 +8,4 @@ Repo includes:
 - At least one cell using colspan or rowspan for a real reason.
 - Page metadata set correctly in the head.
 
-Project assignment link:
-https://roadmap.sh/projects/pricing-comparison-table
+Project assignment link: https://roadmap.sh/projects/pricing-comparison-table
